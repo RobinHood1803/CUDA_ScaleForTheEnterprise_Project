@@ -1,5 +1,3 @@
-# CUDA_ScaleForTheEnterprise_Project
-
 # CUDA Aerial Image Processing
 
 ## Project Description
@@ -39,13 +37,13 @@ On Windows:
 
 ## Code Organization
 
-`build/bin/` This folder holds all binary/executable cde that is built automatically.
+`build/bin/` This folder holds all binary/executable code that is built automatically.
 
 `aerials/` This folder holds the USC-SIPI aerial image dataset (38 TIFF images).
 
 `src/` The source code for this project.
 
-`README.md` The description of the proect.
+`README.md` The description of the project.
 
 `CMakeLists.txt` CMake build configuration for this project.
 
